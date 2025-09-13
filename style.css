@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') 
+              no-repeat center center fixed;
+  background-size: cover;
+  color: #1f2937;
+}
+
+/* overlay biar teks tetap terbaca */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(240, 253, 244, 0.8); /* lapisan hijau muda transparan */
+  z-index: -1;
+}
+
+
+/* overlay biar teks tetap terbaca */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(240, 253, 244, 0.8); /* lapisan hijau muda transparan */
+  z-index: -1;
+}
+
+h1, h2 {
+  color: #065f46;
+}
+
+form {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* label full lebar */
+label {
+  width: 100%;
+  margin: 5px 0;
+}
+
+/* kolom kecil */
+#desc {
+  flex: 2; /* lebih lebar */
+}
+#amount {
+  flex: 1; /* lebih kecil */
+}
+#type {
+  flex: 1;
+}
+button {
+  flex: 1;
+  background: #10b981;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 8px;
+}
+button:hover {
+  background: #059669;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fff;
+  margin: 5px 0;
+  padding: 10px;
+  border-left: 5px solid #10b981;
+  border-radius: 5px;
+}
+li.pengeluaran {
+  border-left-color: #ef4444;
+}
+
+
+h1, h2 {
+  color: #065f46;
+}
+
+form {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+button {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #059669;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fff;
+  margin: 5px 0;
+  padding: 10px;
+  border-left: 5px solid #10b981;
+  border-radius: 5px;
+}
+li.pengeluaran {
+  border-left-color: #ef4444;
+}

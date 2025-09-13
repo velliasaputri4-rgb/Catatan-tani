@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pencatatan Keuangan Tani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pencatatan Keuangan Tani</h1>
+
+  <form id="financeForm">
+    <label for="type">Jenis Transaksi:</label>
+    <select id="type" required>
+      <option value="pemasukan">Pemasukan</option>
+      <option value="pengeluaran">Pengeluaran</option>
+    </select>
+
+    <label for="desc">Deskripsi:</label>
+    <input type="text" id="desc" placeholder="Contoh: Jual jagung" required>
+
+    <label for="amount">Jumlah (Rp):</label>
+    <input type="number" id="amount" min="1" required>
+
+    <button type="submit">Simpan</button>
+  </form>
+
+  <h2>Daftar Transaksi</h2>
+  <ul id="transactionList"></ul>
+
+  <h2>Total Saldo: <span id="total">Rp 0</span></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
